@@ -38,15 +38,15 @@
 ---
 
 <!-- AUTO-STATS:START -->
-_Last updated: 2026-12-23 05:52 KST · public repos: 8 · total stars: 1_
+_Last updated: 2026-12-24 05:45 KST · public repos: 9 · total stars: 1_
 
 ### 🧭 Recently Updated Public Repos
 
+- [seoul-culture-guide](https://github.com/sinwoojin/seoul-culture-guide) · Java · ⭐ 0 — No description yet
 - [sinwoojin](https://github.com/sinwoojin/sinwoojin) · Mixed · ⭐ 0 — No description yet
 - [maple-forest](https://github.com/sinwoojin/maple-forest) · JavaScript · ⭐ 1 — 직업별 전투, 장비 외형과 20스테이지 원정을 지원하는 브라우저 기반 2D 액션 RPG
 - [sitewatch](https://github.com/sinwoojin/sitewatch) · Go · ⭐ 0 — No description yet
 - [woojin](https://github.com/sinwoojin/woojin) · TypeScript · ⭐ 0 — No description yet
-- [react-hydration-safe](https://github.com/sinwoojin/react-hydration-safe) · TypeScript · ⭐ 0 — No description yet
 <!-- AUTO-STATS:END -->
 
 ---
